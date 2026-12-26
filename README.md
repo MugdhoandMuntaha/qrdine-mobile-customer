@@ -1,6 +1,6 @@
 # QR Dine — Flutter Customer Mobile App
 
-Native Cupertino Flutter customer app for scanning table QR codes, browsing restaurant menus, placing orders, and live order tracking.
+Native Cupertino Flutter customer app with **Supabase Auth** (login, signup, magic link & confirmation resend) for scanning table QR codes, browsing restaurant menus, placing orders, and live order tracking.
 
 > Standalone export of `mobile/qrdine_customer` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo.
 
